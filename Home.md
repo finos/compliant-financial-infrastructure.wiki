@@ -19,13 +19,13 @@ The working group will produce multiple Cloud Service Certification artifacts (t
 * Hold biweekly (2 week interval) meetings to do show 'n tell and determine fitness.  We will have this mailing list to communicate more frequently as well.
 * Within 1 month (2 meetings) we will determine fitness of work and begin peer review if enough content is complete.
 
-## [Open Volunteer Roles](https://finosfoundation.atlassian.net/wiki/spaces/FDX/pages/1178206217/Open+Volunteer+Roles)
-* [Compliance Framework Mapping Role](https://finosfoundation.atlassian.net/wiki/spaces/FDX/pages/1178271750/Compliance+Framework+Mapping+Role)
-* [Cloud Service Certification Documentation Role](https://finosfoundation.atlassian.net/wiki/spaces/FDX/pages/1178402847/Cloud+Service+Certification+Documentation+Role)
-* [Codified Controls Development Role](https://finosfoundation.atlassian.net/wiki/spaces/FDX/pages/1178239029/Codified+Controls+Development+Role)
-* [BDD Test Case Development Role](https://finosfoundation.atlassian.net/wiki/spaces/FDX/pages/1178206230/BDD+Test+Case+Development+Role)
-* [Peer Reviewer Role](https://finosfoundation.atlassian.net/wiki/spaces/FDX/pages/1178271767/Peer+Reviewer+Role)
-* [Cloud Service Effort Owner](https://finosfoundation.atlassian.net/wiki/spaces/FDX/pages/1178304603/Cloud+Service+Effort+Owner)
+## [Open Volunteer Roles](https://github.com/finos/cloud-service-certification/wiki/Open-Volunteer-Roles)
+* [Compliance Framework Mapping Role](https://github.com/finos/cloud-service-certification/wiki/Compliance-Framework-Mapping-Role)
+* [Cloud Service Certification Documentation Role](https://github.com/finos/cloud-service-certification/wiki/Cloud-Service-Certification-Documentation-Role)
+* [Codified Controls Development Role](https://github.com/finos/cloud-service-certification/wiki/Codified-Controls-Development-Role)
+* [BDD Test Case Development Role](https://github.com/finos/cloud-service-certification/wiki/BDD-Test-Case-Development-Role)
+* [Peer Reviewer Role](https://github.com/finos/cloud-service-certification/wiki/Peer-Reviewer-Role)
+* [Cloud Service Effort Owner](https://github.com/finos/cloud-service-certification/wiki/Cloud-Service-Effort-Owner)
 
 # Group Information
 * [Minutes](https://finosfoundation.atlassian.net/wiki/spaces/FDX/pages/917962769/Minutes)
