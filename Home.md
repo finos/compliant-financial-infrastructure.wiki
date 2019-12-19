@@ -49,7 +49,7 @@ Original Contribution JIRA: [https://finosfoundation.atlassian.net/browse/CONTRI
 | Name             | Organization      | Role         | GitHub ID        |
 | ---------------- | ----------------- | ------------ | ---------------- |
 | Jason Nelson     | JPMC**            | Chair        | [git-hub-forwork1](https://github.com/git-hub-forwork1) |
-| James McLeod     | FINOS             | Participant  | [git-hub-forwork1](https://github.com/mcleo-d) |
+| James McLeod     | FINOS             | Participant  | [mcleo-d](https://github.com/mcleo-d) |
 | Jonathan Meadows | JPMC**            | Participant  |                  |	
 | Gavin Manning    | DB**              | Participant  |                  |
 | Colin May        | Credit Suisse**   | Participant  |                  |
