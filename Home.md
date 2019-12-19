@@ -1,5 +1,3 @@
-The [Cloud Service Certification Project Page](https://finosfoundation.atlassian.net/wiki/spaces/FDX/pages/904626436/Cloud+Service+Certification+Project) is also found on the FINOS wiki whilst content is being migrated to GitHub.
-
 # Project Charter
 ## Mission
 The mission of the Cloud Service Certification Working Group is to accelerate the development, deployment, and adoption of a common set of controls and tests for cloud services.
