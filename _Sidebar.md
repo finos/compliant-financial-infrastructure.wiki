@@ -1,16 +1,8 @@
-# Project Participants
-
-- Jason Nelson
-- James McLeod
-- Jonathan Meadows
-- Gavin Manning
-- Colin May	
-- Astha Malik	
-- Abdullah Garcia
-- Tais O'Dwyer	
-- Jonathan Hodgson	
-- Stuart Buckland	
-- Jonathan Altman
+## [Project Charter](https://github.com/finos/cloud-service-certification/wiki)
+- [Approach and Proposed Solution](https://github.com/finos/cloud-service-certification/wiki#approach-and-proposed-solution)
+- [Launch](https://github.com/finos/cloud-service-certification/wiki#launch)
+- [Group Information](https://github.com/finos/cloud-service-certification/wiki#group-information)
+- [Project Participants](https://github.com/finos/cloud-service-certification/wiki#project-participants)
 
 ## [Open Volunteer Roles](https://github.com/finos/cloud-service-certification/wiki/Open-Volunteer-Roles)
 
