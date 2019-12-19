@@ -34,8 +34,6 @@ The working group will produce multiple Cloud Service Certification artifacts (t
 
   * **Schedule:** Group meets every other Thursday at 10am ET / 3pm London.
 
-  * **Next meeting:** August 29th @ 10am ET / 3pm BST.
-
   * **Webex:** [https://finos.webex.com/finos/j.php?MTID=me0b8e6061812f875505b0caaceac3321](https://finos.webex.com/finos/j.php?MTID=me0b8e6061812f875505b0caaceac3321)
   * **Dial-in:** 
 
@@ -51,6 +49,7 @@ Original Contribution JIRA: [https://finosfoundation.atlassian.net/browse/CONTRI
 | Name             | Organization      | Role         | GitHub ID        |
 | ---------------- | ----------------- | ------------ | ---------------- |
 | Jason Nelson     | JPMC**            | Chair        | [git-hub-forwork1](https://github.com/git-hub-forwork1) |
+| James McLeod     | FINOS             | Participant  | [git-hub-forwork1](https://github.com/mcleo-d) |
 | Jonathan Meadows | JPMC**            | Participant  |                  |	
 | Gavin Manning    | DB**              | Participant  |                  |
 | Colin May        | Credit Suisse**   | Participant  |                  |
