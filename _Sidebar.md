@@ -1,4 +1,4 @@
-## [Project Charter](https://github.com/finos/cloud-service-certification/wiki)
+## [Project Charter](https://github.com/finos/cloud-service-certification/wiki#project-charter)
 - [Approach and Proposed Solution](https://github.com/finos/cloud-service-certification/wiki#approach-and-proposed-solution)
 - [Launch](https://github.com/finos/cloud-service-certification/wiki#launch)
 - [Group Information](https://github.com/finos/cloud-service-certification/wiki#group-information)
