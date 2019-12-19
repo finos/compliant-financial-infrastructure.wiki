@@ -34,6 +34,8 @@ The working group will produce multiple Cloud Service Certification artifacts (t
 
   * **Schedule:** Group meets every other Thursday at 10am ET / 3pm London.
 
+  * **Next Meeting:** Next meeting **Thursday 16th January 2020**
+
   * **Webex:** [https://finos.webex.com/finos/j.php?MTID=me0b8e6061812f875505b0caaceac3321](https://finos.webex.com/finos/j.php?MTID=me0b8e6061812f875505b0caaceac3321)
   * **Dial-in:** 
 
