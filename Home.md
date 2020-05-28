@@ -57,7 +57,6 @@ Original Contribution JIRA: [https://finosfoundation.atlassian.net/browse/CONTRI
 | Colin May        | Credit Suisse**   | Participant  |                  |
 | Astha Malik      | Microsoft         | Participant  |                  |
 | Abdullah Garcia  | JPMC**            | Participant  |                  |
-| Tais O'Dwyer     | Google            | Participant  |                  |
 | Jonathan Hodgson | Morgan Stanley ** | Participant  |                  |
 | Stuart Buckland  | UBS**             | Participant  |                  |
 | Jonathan Altman  | CapitalOne**      | Participant  |                  |
